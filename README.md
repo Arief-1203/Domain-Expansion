@@ -26,8 +26,7 @@ You need a modern web browser (Chrome, Edge, Firefox) and a webcam.
 ### Installation
 1.  **Clone the repo**
     ```bash
-    git clone [https://github.com/reinesana/SAT0RU.git](https://github.com/reinesana/SAT0RU.git)
-    cd SAT0RU
+    https://github.com/Arief-1203/Domain-Expansion.git
     ```
 
 2.  **Run the project**
@@ -36,3 +35,4 @@ You need a modern web browser (Chrome, Edge, Firefox) and a webcam.
 ## Note 
 
 Don't forget to stared this Repo.
+
